@@ -1,0 +1,2 @@
+# smart-ideas-for-student
+🙌
